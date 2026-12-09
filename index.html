@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Security: everything loads from this site only (no third-party requests), and no inline
+     scripts or styles are allowed. Keep CSS in style.css and JS in main.js. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Bassel Modad</title>
+<meta name="description" content="Bassel Modad (Bassel Abou Ali Modad) is a postdoctoral researcher at the University of Southern California working on wireless channel modeling, line-of-sight probability, GPU-accelerated ray tracing and machine learning for the physical layer.">
+<meta property="og:title" content="Bassel Modad">
+<meta property="og:description" content="Wireless channel modeling, GPU ray tracing and machine learning for the physical layer. Postdoctoral researcher at USC.">
+<meta property="og:type" content="profile">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<header class="top"><div class="wrap"><b>Bassel Modad</b><nav aria-label="Sections"><a href="#news">News</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+
+<section class="band intro" aria-label="Introduction"><div class="wrap ig">
+  <div>
+    <h1 class="hey">Hi, I'm Bassel Modad.</h1>
+    <p class="lead">I work across GPU computing, deep learning and wireless communications.</p>
+    <p class="more-bio">I'm a postdoc in Prof. Andreas F. Molisch's WiDeS group at USC. On the GPU side, I write high-performance C++ and CUDA, including a ray tracer for RF signal propagation that runs directly on 3D point clouds. In deep learning, I train PyTorch models for channel prediction, path-loss maps and indoor localization. In wireless, I model how signals propagate through real environments, from line-of-sight statistics learned from nationwide geospatial data to site-specific channel prediction. I finished my PhD at USC in 2026, spent two summers at Samsung Research America, and did my undergrad and master's at the American University of Beirut.</p>
+    <div class="cta">
+      <a class="pill dark" href="mailto:basselm95@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Email me</a>
+      <a class="pill" href="https://www.linkedin.com/in/bassel-modad-38204121a/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18"/></svg>LinkedIn</a>
+      <a class="pill" href="https://github.com/bassel-modad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>GitHub</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=BbYjlvcQbscC&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg>Google Scholar</a>
+    </div>
+    <div class="meta">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Los Angeles</span>
+      <i>Channel modeling</i><i>Ray tracing</i><i>Digital twins</i><i>GPU computing</i><i>ML for PHY</i>
+    </div>
+  </div>
+  <div class="pic">
+    <div class="ring"><img src="photo.jpg" alt="Bassel Modad" width="600" height="600" decoding="async"></div>
+    <div class="badge"><b aria-hidden="true"></b>Postdoc at USC</div>
+  </div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap ng">
+  <div>
+    <div class="sh"><h2>News</h2></div>
+    <dl class="nl">
+      <div><dt>Sep 2026</dt><dd>Started as a postdoctoral researcher in the WiDeS group at USC.</dd></div>
+      <div><dt>Jul 2026</dt><dd>Defended my PhD dissertation, <i>Computational Methods for Wireless Channel Modeling for 5G and Beyond</i>.</dd></div>
+      <div><dt>Jun 2026</dt><dd>OmniLoc, a geometry-aware foundation model for indoor localization, is out on <a href="https://arxiv.org/abs/2606.11490">arXiv</a>.</dd></div>
+      <div><dt>Nov 2025</dt><dd>Our framework for line-of-sight probability from nationwide geospatial data is on <a href="https://arxiv.org/abs/2511.16827">arXiv</a>, now published in IEEE Transactions on Wireless Communications.</dd></div>
+    </dl>
+  </div>
+  <div>
+    <div class="sh"><h2>Education</h2></div>
+    <ul class="ed">
+      <li><p class="d">PhD, Electrical Engineering</p><p class="s">University of Southern California, 2026</p></li>
+      <li><p class="d">M.Eng., Electrical and Computer Engineering</p><p class="s">American University of Beirut, 2019</p></li>
+      <li><p class="d">B.Eng., Computer and Communications Engineering</p><p class="s">American University of Beirut, 2017</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="research"><div class="wrap">
+  <div class="sh"><h2>Research</h2></div>
+  <div class="thr">
+    <article>
+      <figure class="fg f1">
+        <svg id="d1" viewBox="0 0 240 120" role="img" aria-label="Line-of-sight probability falling with distance, with per-cell measurements scattered around the fitted curve"></svg>
+        <figcaption>LOS probability against distance: the fitted model (line) and individual cells (dots), whose spread the models capture.</figcaption>
+      </figure>
+      <h3>Line-of-sight probability at national scale</h3>
+      <p>A framework that turns building and terrain databases into high-accuracy line-of-sight models, applied to more than 13,000 real macrocell sites across the United States. Each cell's parameters are treated as random variables, visibility regions keep predictions consistent as users move, and the results show how much cell-edge outage and interference shift as a consequence.</p>
+      <p class="note">IEEE TWC 2026. Follow-up under review at IEEE TVT.</p>
+    </article>
+    <article>
+      <figure class="fg f2">
+        <svg viewBox="0 0 240 120" role="img" aria-label="Two buildings drawn as point clouds, with a direct ray and a reflected ray reaching a receiver">
+          <defs><pattern id="pc" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.15" class="pd"/></pattern></defs>
+          <rect x="16" y="22" width="62" height="86" fill="url(#pc)"/>
+          <rect x="156" y="40" width="70" height="68" fill="url(#pc)"/>
+          <path class="ax" d="M6 108H234"/>
+          <path class="cv" d="M78 18 156 70 120 106"/>
+          <path class="dash" d="M78 18 120 106"/>
+          <circle class="tx" cx="78" cy="18" r="4.5"/>
+          <circle class="rx" cx="120" cy="106" r="3.5"/>
+        </svg>
+        <figcaption>Rays traced on a LiDAR point cloud: a direct path (dashed) and a reflection off the facade reach the receiver.</figcaption>
+      </figure>
+      <h3>GPU ray tracing on point clouds</h3>
+      <p>A C++/CUDA ray tracer that predicts site-specific channels straight from LiDAR point clouds, including the processing pipeline and the diffraction and diffuse scattering that cluttered scenes need, calibrated against 60 GHz measurements. It runs about five times faster than a widely used commercial ray tracer.</p>
+      <p class="note">Core of my dissertation. Journal paper in preparation.</p>
+    </article>
+    <article>
+      <figure class="fg f3">
+        <svg id="d3" viewBox="0 0 240 120" role="img" aria-label="Predicted path-loss map as a grid of coloured cells, strongest near the transmitter"></svg>
+        <figcaption>A predicted path-loss map: received power is strongest near the transmitter and fades with distance and obstruction.</figcaption>
+      </figure>
+      <h3>Machine learning for the physical layer</h3>
+      <p>Deep-learning extrapolation of channel state information across antennas, path-loss map prediction from multi-fidelity data, and foundation models for anchor-free indoor localization. At Samsung Research America I applied learning to precoder (PMI) upsampling and secondary-cell channel prediction.</p>
+      <p class="note">OmniLoc preprint, 2026. Patent filing with Samsung.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="publications"><div class="wrap">
+  <div class="sh"><h2>Selected publications</h2></div>
+  <ol class="pl">
+    <li><span class="tag tj">IEEE TWC 2026</span><div>
+      <p class="t"><a href="https://arxiv.org/abs/2511.16827">Line-of-Sight Probability in Macrocells: Framework, Statistical Models, and Parametrization From Massive Real-World Datasets in the USA</a></p>
+      <p class="au"><b>B. Abou Ali Modad</b>, X. Yu, Y.-Y. Chiang, A. F. Molisch</p>
+      <p class="v"><i>IEEE Transactions on Wireless Communications</i>, vol. 25, pp. 14397–14412, 2026. <a href="https://arxiv.org/abs/2511.16827">arXiv</a></p>
+    </div></li>
+    <li><span class="tag tr">Under review</span><div>
+      <p class="t">Line-of-Sight Probability in Macrocells: Statistical Modeling and Parameterization of Non-monotonous Distance Dependence and Spatial Correlation</p>
+      <p class="au"><b>B. Abou Ali Modad</b>, X. Yu, Y.-Y. Chiang, A. F. Molisch</p>
+      <p class="v"><i>IEEE Transactions on Vehicular Technology</i></p>
+    </div></li>
+    <li><span class="tag tp">arXiv 2026</span><div>
+      <p class="t"><a href="https://arxiv.org/abs/2606.11490">OmniLoc: A Geometry-Aware Foundation Model for Anchor-Free UE Localization Across Diverse Indoor Environments</a></p>
+      <p class="au">L. Chu, Y. Zhang, O. G. Serbetci, A. Katiyar, <b>B. Abou Ali Modad</b>, A. F. Molisch</p>
+      <p class="v">Preprint, arXiv:2606.11490, 2026. <a href="https://arxiv.org/abs/2606.11490">arXiv</a></p>
+    </div></li>
+    <li><span class="tag tc">GLOBECOM 2022</span><div>
+      <p class="t">Cell-by-Cell Line-of-Sight Probability Models Based on Real-World Base Station Deployment</p>
+      <p class="au"><b>B. Abou Ali Modad</b>, X. Yu, H. J. Song, Y.-Y. Chiang, A. F. Molisch</p>
+      <p class="v"><i>IEEE Global Communications Conference (GLOBECOM)</i>, pp. 4782–4787, 2022.</p>
+    </div></li>
+  </ol>
+  <p class="more">Further papers in IEEE ICC, the IEEE Open Journal of Antennas and Propagation, and earlier work from AUB are listed on <a href="https://scholar.google.com/citations?user=BbYjlvcQbscC&amp;hl=en">Google Scholar</a>.</p>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <div class="sh"><h2>Experience</h2></div>
+  <div class="xg">
+    <ol class="tl">
+      <li><time>2026 – now</time><div><h3>Postdoctoral Researcher</h3><p class="org">University of Southern California, WiDeS group</p><p>Channel modeling, digital twins and machine learning for the physical layer, with Prof. Andreas F. Molisch.</p></div></li>
+      <li><time>2019 – 2026</time><div><h3>Graduate Research Assistant</h3><p class="org">University of Southern California</p><p>Line-of-sight modeling from massive geospatial datasets and a GPU ray tracer for site-specific channel prediction.</p></div></li>
+      <li><time>Summer 2023</time><div><h3>R&amp;D Engineering Intern</h3><p class="org">Samsung Research America</p><p>Machine learning for PMI upsampling and secondary-cell channel prediction, from data generation through model training. Co-inventor on a patent filing.</p></div></li>
+      <li><time>Summer 2021</time><div><h3>R&amp;D Engineering Intern</h3><p class="org">Samsung Research America</p><p>Fixed-point channel generation for hardware in MATLAB, with performance benchmarks across hardware constraints and high-mobility conditions.</p></div></li>
+      <li><time>2017 – 2019</time><div><h3>Research Assistant</h3><p class="org">American University of Beirut</p><p>Standard-compliant multi-channel 802.11 MAC scheduling for dense IoT networks, simulated in NS-3. As an undergraduate, designed reconfigurable antennas for cognitive radio in Ansys HFSS and fabricated prototypes.</p></div></li>
+    </ol>
+    <aside class="side">
+      <section><h3>Programming and performance</h3><div class="chips c1"><span>C++</span><span>CUDA</span><span>Python</span><span>MATLAB</span><span>Nsight Systems</span><span>Nsight Compute</span></div></section>
+      <section><h3>Machine learning</h3><div class="chips c2"><span>PyTorch</span><span>CNNs and U-Nets</span><span>Diffusion models</span><span>Reinforcement learning</span></div></section>
+      <section><h3>Wireless and simulation</h3><div class="chips c3"><span>Sionna</span><span>NVIDIA Aerial</span><span>Wireless InSite</span><span>NS-3</span><span>Ansys HFSS</span></div></section>
+      <section><h3>Service and mentoring</h3><p>Contributions to ITU-R standards working groups.</p><p>Led student teams of up to ten on the lab's ray-tracing software.</p></section>
+    </aside>
+  </div>
+</div></section>
+
+<footer class="band foot" id="contact"><div class="wrap">
+  <div class="fw">
+    <h2>Get in touch</h2>
+    <p>Collaborations, talks and roles in wireless systems, GPU computing and machine learning. Email is the quickest way to reach me.</p>
+    <div class="mrow">
+      <a class="mail" href="mailto:basselm95@gmail.com">basselm95@gmail.com</a>
+      <button class="pill sm" id="copy" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg><span>Copy</span></button>
+    </div>
+    <div class="fl">
+      <a class="pill" href="https://www.linkedin.com/in/bassel-modad-38204121a/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18"/></svg>LinkedIn</a>
+      <a class="pill" href="https://github.com/bassel-modad"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>GitHub</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=BbYjlvcQbscC&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg>Google Scholar</a>
+    </div>
+  </div>
+  <p class="fine">© 2026 Bassel Modad. Last updated December 2026.</p>
+</div></footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
